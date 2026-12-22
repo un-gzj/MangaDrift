@@ -97,7 +97,7 @@ jobs:
       - name: Package complete source and models
         run: |
           git archive --format=zip -1 -o MangaDrift-1.0.0-source.zip "$FINAL_SHA"
-          cp docs/guide.html "漫译球-上手指南.html"
+          cp docs/guide.html MangaDrift-1.0.0-guide.html
           ls -lh MangaDrift-1.0.0.apk MangaDrift-1.0.0-source.zip
 
       - name: Upload build artifact
@@ -119,7 +119,7 @@ jobs:
             MangaDrift-1.0.0.apk \
             MangaDrift-1.0.0.apk.sha256 \
             MangaDrift-1.0.0-source.zip \
-            "漫译球-上手指南.html" \
+            MangaDrift-1.0.0-guide.html \
             --clobber
 
       - name: Point v1.0.0 tag at final complete tree

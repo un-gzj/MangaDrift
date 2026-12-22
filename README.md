@@ -19,7 +19,7 @@ APK 是正式签名的 Release 版本，`arm64-v8a` 真机与 `x86_64` 模拟器
 APK 的 SHA-256：
 
 ```text
-1d13890f8035bd6cfaf492d22bd3fbfb0aa102623a8f9da87739ed73bb0adb50
+2aedcce6bc624fe7ec14e6653d765e9419170815bc2bf2f5adb2fa3f24d473dc
 ```
 
 Windows 校验示例：
@@ -32,7 +32,7 @@ Get-FileHash .\MangaDrift-1.0.0.apk -Algorithm SHA256
 
 ## 演示
 
-以下截图来自 Android 15 x86_64 模拟器中实际安装运行的正式签名包，不是设计稿。
+以下截图来自 Android 15 x86_64 模拟器中实际安装运行的 1.0.0 签名构建，不是设计稿。
 
 <p>
   <img src="docs/screenshots/home.png" width="260" alt="漫译球首页与离线模型加载界面">
@@ -80,7 +80,7 @@ Get-FileHash .\MangaDrift-1.0.0.apk -Algorithm SHA256
 
 ## 已验证范围与已知问题
 
-- 正式签名的 `MangaDrift-1.0.0.apk` 已在 Android 15 x86_64 模拟器上安装运行，签名方案 v2/v3 和 16 KB 对齐检查通过。
+- 1.0.0 的已签名测试构建已在 Android 15 x86_64 模拟器上安装运行。GitHub Release 附件由同一份源码、模型和发布签名证书在 GitHub Actions 中重新构建，并通过签名方案 v2/v3 和 16 KB 对齐检查；该云端重建包没有再次在模拟器中安装复测。
 - 8 项 JVM 自动测试全部通过，覆盖纵向与反向滚动、遮罩、静态白页、切页清除、日语竖列合并、界面噪声、异步坐标换算、滚动中的半截竖列过滤。
 - 实测过应用内日文试读漫画的滚动、暂停、隐藏、通知恢复、结束共享和锁屏清理；只共享系统相册时测试过英语与韩语图片；最终构建也验证了日语横排和竖排。
 - 韩语天气句测试出现过误译；花字、特殊字体、密集分镜和快速滑动仍是难点。
