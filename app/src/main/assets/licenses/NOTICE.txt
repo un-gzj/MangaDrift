@@ -1,0 +1,27 @@
+第三方材料 / Third-party materials
+
+漫译球 (MangaDrift) 应用源代码、原创绘图与试读对白：MIT，见 App.txt。
+第三方组件、模型和权重不因本应用的许可而重新授权。可在配套源码的 MODEL_SOURCES.json 找到精确来源与 SHA-256。
+
+PaddleOCR (PaddlePaddle authors) / RapidOCR (RapidAI authors) — Apache License 2.0.
+https://github.com/PaddlePaddle/PaddleOCR
+https://github.com/RapidAI/RapidOCR
+https://www.modelscope.cn/models/RapidAI/RapidOCR
+Unmodified ONNX exports: PP-OCRv5 mobile detection & recognition (Japanese),
+PP-OCRv4 mobile recognition (Korean / English), redistributed with original notices.
+
+ONNX Runtime 1.22.0 — Microsoft Corporation, MIT.
+https://github.com/microsoft/onnxruntime/tree/v1.22.0
+See ONNXRuntime.txt and ONNX-ThirdPartyNotices.txt.
+
+Firefox Translations / Project Bergamot — Mozilla Public License 2.0.
+The original Mozilla sources of the embedded WebAssembly engine and loader are available at:
+https://github.com/mozilla/translations/tree/1de4a085d3a7afb625c51a60aabb5ad298e4059f/inference
+https://github.com/mozilla-firefox/firefox/tree/main/toolkit/components/translations/bergamot-translator
+The separate app-specific translate.js is MIT. The unmodified language data files in mt/ are obtained
+from the Mozilla Firefox Remote Settings translations-models-v2 collection, decompressed, not retrained.
+https://firefox.settings.services.mozilla.com/v1/buckets/main/collections/translations-models-v2/records
+https://github.com/mozilla/translations
+https://github.com/mozilla/firefox-translations-models
+See MPL-2.0.txt. The included model files and JavaScript are also provided with the source archive.
+All product and project names belong to their respective owners. No endorsement is implied.
