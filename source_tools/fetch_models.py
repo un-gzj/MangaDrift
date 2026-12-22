@@ -39,7 +39,8 @@ def main() -> int:
         data = download(item["url"])
 
         if item.get("encoding") == "GitHub blob base64":
-            data = base64.b64decode(json.loads(data)["content"], validate=True)
+            encoded = "".join(json.loads(data)["content"].split())
+            data = base64.b64decode(encoded, validate=True)
         elif item.get("compression") == "zstd":
             expected_download = item.get("downloadSha256")
             if expected_download and digest(data) != expected_download:
