@@ -36,6 +36,13 @@ def main() -> int:
     for item in items:
         target = ASSETS / item["asset"]
         target.parent.mkdir(parents=True, exist_ok=True)
+        # bergamot.js is already tracked in Git; keeping it here also avoids
+        # unauthenticated GitHub API rate limits on shared hosted runners.
+        if target.exists():
+            existing = target.read_bytes()
+            if len(existing) == item["size"] and digest(existing) == item["sha256"]:
+                print(f"already verified {item['asset']}")
+                continue
         data = download(item["url"])
 
         if item.get("encoding") == "GitHub blob base64":
